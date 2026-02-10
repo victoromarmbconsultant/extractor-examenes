@@ -1,0 +1,84 @@
+.menu-principal {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+}
+
+.menu-botones {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  width: 100%;
+  max-width: 500px;
+}
+
+.btn-menu {
+  padding: 2rem 3rem;
+  font-size: 1.8rem;
+  font-weight: 700;
+  border: none;
+  border-radius: 15px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  min-height: 100px;
+}
+
+.btn-menu:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+}
+
+.btn-menu:active {
+  transform: translateY(-2px);
+}
+
+.btn-camara {
+  background: #007bff;
+  color: white;
+}
+
+.btn-imagen {
+  background: #28a745;
+  color: white;
+}
+
+.btn-salir-menu {
+  background: #dc3545;
+  color: white;
+}
+
+.btn-salir {
+  position: absolute;
+  top: 1rem;
+  left: 1rem;
+  padding: 0.8rem 1.5rem;
+  font-size: 1rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  background: rgba(255, 255, 255, 0.9);
+  color: #333;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+.btn-salir:hover {
+  background: white;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+@media (max-width: 768px) {
+  .btn-menu {
+    font-size: 1.4rem;
+    padding: 1.5rem 2rem;
+    min-height: 80px;
+  }
+}
